@@ -16,6 +16,9 @@ consumer_groups:
 - name: silver
   tags:
   - platform-repo-managed
+- name: bronze
+  tags:
+  - platform-repo-managed
 consumers:
 - groups:
   - name: platinum
