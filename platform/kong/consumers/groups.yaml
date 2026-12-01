@@ -3,4 +3,3 @@ consumer_groups:
 - name: lifetime
 - name: platinum
 - name: silver
-- name: bronze
